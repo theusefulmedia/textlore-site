@@ -301,7 +301,9 @@ def build(src):
     body = text[meta_block.end():]
     home = meta["path"] == "index.html"
     body = re.sub(r"\{\{icon:([\w-]+)\}\}", lambda m: icon(m.group(1)), body)
-    body = body.replace("{{price}}", str(LADDER["price"])).replace("{{cut}}", f"{LADDER['price']*0.5:.2f}".rstrip("0").rstrip("."))
+    cut_val = LADDER["price"] * 0.5
+    cut_str = f"{int(cut_val)}" if cut_val.is_integer() else f"{cut_val:.2f}"
+    body = body.replace("{{price}}", str(LADDER["price"])).replace("{{cut}}", cut_str)
     body = re.sub(r"\{\{shothero:([^}]+)\}\}", lambda m: shot(m, True), body)
     body = re.sub(r"\{\{shot:([^}]+)\}\}", shot, body)
     body = re.sub(r"\{\{shotdark:([^}]+)\}\}", shotdark, body)
