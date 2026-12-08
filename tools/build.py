@@ -213,6 +213,7 @@ def footer(home):
         <li><a href="{pre}#features">Features</a></li>
         <li><a href="{pre}#relive">Your Lore</a></li>
         <li><a href="{pre}#pricing">Pricing</a></li>
+        <li><a href="/legal/">For legal &amp; court</a></li>
         <li><a class="download" href="{DOWNLOAD}">Download</a></li>
         <li><a href="/gift/">Give as a gift</a></li>
       </ul></div>
@@ -228,8 +229,9 @@ def footer(home):
       <div><h2 class="footer__h">Company</h2><ul>
         <li><a href="/about/">About</a></li>
         <li><a href="https://theusefulmedia.com" rel="noopener">The Useful Media Co.</a></li>
+        <li><a href="https://theusefulmedia.com/apps/app/textlore/" rel="noopener">The Useful Apps</a></li>
         <li><a href="https://theusefulmedia.com/tech/" rel="noopener">Newsletter</a></li>
-        <li><a href="/affiliates/">Affiliates: earn 30%</a></li>
+        <li><a href="/affiliates/">Affiliates: earn 50%</a></li>
       </ul></div>
     </div>
     <div class="footer__cta">
@@ -299,7 +301,7 @@ def build(src):
     body = text[meta_block.end():]
     home = meta["path"] == "index.html"
     body = re.sub(r"\{\{icon:([\w-]+)\}\}", lambda m: icon(m.group(1)), body)
-    body = body.replace("{{price}}", str(LADDER["price"])).replace("{{cut}}", f"{LADDER['price']*0.3:.2f}".rstrip("0").rstrip("."))
+    body = body.replace("{{price}}", str(LADDER["price"])).replace("{{cut}}", f"{LADDER['price']*0.5:.2f}".rstrip("0").rstrip("."))
     body = re.sub(r"\{\{shothero:([^}]+)\}\}", lambda m: shot(m, True), body)
     body = re.sub(r"\{\{shot:([^}]+)\}\}", shot, body)
     body = re.sub(r"\{\{shotdark:([^}]+)\}\}", shotdark, body)

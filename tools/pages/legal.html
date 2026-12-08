@@ -1,0 +1,1053 @@
+<!--
+path: legal/index.html
+title: Export iMessages & WhatsApp for court on Mac | Textlore
+description: Turn iMessage, SMS and WhatsApp chats into a dated PDF transcript with phone numbers, timestamps and photos, 100% offline on your Mac. Free 14-day trial, pay once.
+head: legal-head.txt
+updated: 2026-12-08
+-->
+<style>
+.legal-page {
+  --lg-bg: #FAFAF8;
+  --lg-surface: #FFFFFF;
+  --lg-surface-2: #F2F1EC;
+  --lg-ink: #17172B;
+  --lg-ink-2: #4A4A63;
+  --lg-ink-3: #666680;
+  --lg-line: rgba(23, 23, 43, 0.11);
+  --lg-line-2: rgba(23, 23, 43, 0.2);
+  --lg-purple: #7C5CFC;
+  --lg-purple-ink: #5B3CE6;
+  --lg-purple-soft: rgba(124, 92, 252, 0.11);
+  --lg-green: #16803C;
+  --lg-green-soft: rgba(22, 128, 60, 0.11);
+  --lg-red: #B42318;
+  --lg-red-soft: rgba(180, 35, 24, 0.09);
+  --lg-shadow: 0 1px 2px rgba(23, 23, 43, 0.05), 0 18px 44px rgba(23, 23, 43, 0.09);
+  --lg-font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", system-ui, sans-serif;
+  background: var(--lg-bg);
+  color: var(--lg-ink);
+  font-family: var(--lg-font);
+}
+@media (prefers-color-scheme: dark) {
+  .legal-page {
+    --lg-bg: #000000;
+    --lg-surface: #0D0D12;
+    --lg-surface-2: #16161F;
+    --lg-ink: #F5F5F7;
+    --lg-ink-2: #B9B9C8;
+    --lg-ink-3: #8E8EA0;
+    --lg-line: rgba(255, 255, 255, 0.11);
+    --lg-line-2: rgba(255, 255, 255, 0.22);
+    --lg-purple: #8B6EFF;
+    --lg-purple-ink: #B39EFF;
+    --lg-purple-soft: rgba(139, 110, 255, 0.17);
+    --lg-green: #4ADE80;
+    --lg-green-soft: rgba(74, 222, 128, 0.13);
+    --lg-red: #F87171;
+    --lg-red-soft: rgba(248, 113, 113, 0.13);
+    --lg-shadow: 0 2px 6px rgba(0, 0, 0, 0.6), 0 24px 60px rgba(0, 0, 0, 0.8);
+  }
+}
+.legal-page h1, .legal-page h2, .legal-page h3 {
+  font-family: var(--lg-font);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--lg-ink);
+}
+.legal-page h1 em, .legal-page h2 em {
+  font-style: normal;
+  color: var(--lg-purple-ink);
+}
+.lg-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--lg-purple-ink);
+}
+.lg-eyebrow::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--lg-purple);
+  box-shadow: 0 0 0 4px var(--lg-purple-soft);
+}
+.lg-hero {
+  position: relative;
+  padding: 122px 0 72px;
+  overflow: hidden;
+}
+.lg-hero__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.96fr) minmax(0, 1.04fr);
+  gap: 40px 48px;
+  align-items: center;
+}
+.lg-hero h1 {
+  margin-top: 18px;
+  font-size: clamp(36px, 4.6vw, 58px);
+  line-height: 1.04;
+}
+.lg-hero__lede {
+  margin-top: 18px;
+  max-width: 540px;
+  font-size: clamp(17px, 1.5vw, 19.5px);
+  line-height: 1.55;
+  color: var(--lg-ink-2);
+}
+.lg-hero__cta {
+  margin-top: 28px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+.lg-btn-primary {
+  --b-bg: var(--lg-purple);
+  --b-ink: #FFFFFF;
+  box-shadow: 0 8px 24px rgba(124, 92, 252, 0.28);
+}
+.lg-btn-primary:hover {
+  box-shadow: 0 14px 32px rgba(124, 92, 252, 0.42);
+}
+.lg-btn-ghost {
+  --b-bg: var(--lg-surface);
+  --b-ink: var(--lg-ink);
+  box-shadow: inset 0 0 0 1.5px var(--lg-line-2);
+}
+.lg-btn-ghost:hover {
+  box-shadow: inset 0 0 0 1.5px var(--lg-ink);
+}
+.lg-alt-price {
+  margin-top: 14px;
+  font-size: 14.5px;
+  color: var(--lg-ink-3);
+}
+.lg-alt-price a {
+  color: var(--lg-purple-ink);
+  font-weight: 600;
+}
+.lg-req-bar {
+  margin-top: 22px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+  padding: 12px 16px;
+  border-radius: 14px;
+  background: var(--lg-surface);
+  border: 1px solid var(--lg-line);
+  font-size: 13.5px;
+  color: var(--lg-ink-2);
+}
+.lg-req-bar span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.lg-req-bar svg {
+  width: 15px;
+  height: 15px;
+  color: var(--lg-purple-ink);
+  flex: none;
+}
+
+/* Interactive Court PDF Studio */
+.lg-studio {
+  border-radius: 24px;
+  background: var(--lg-surface);
+  border: 1px solid var(--lg-line);
+  box-shadow: var(--lg-shadow);
+  overflow: hidden;
+}
+.lg-studio__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px 18px;
+  background: var(--lg-surface-2);
+  border-bottom: 1px solid var(--lg-line);
+}
+.lg-dots {
+  display: flex;
+  gap: 7px;
+}
+.lg-dots i {
+  display: block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--lg-line-2);
+}
+.lg-studio__title {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--lg-ink-2);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.lg-studio__badge {
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 4px 9px;
+  border-radius: 999px;
+  background: var(--lg-purple-soft);
+  color: var(--lg-purple-ink);
+  white-space: nowrap;
+}
+.lg-toggles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--lg-line);
+  background: var(--lg-surface);
+}
+.lg-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--lg-line-2);
+  background: transparent;
+  color: var(--lg-ink-2);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s, border-color 0.2s, color 0.2s, transform 0.2s var(--bounce);
+}
+.lg-chip:hover {
+  border-color: var(--lg-purple);
+  color: var(--lg-ink);
+  transform: translateY(-1px);
+}
+.lg-chip:active {
+  transform: scale(0.96);
+}
+.lg-chip[aria-pressed="true"] {
+  background: var(--lg-purple);
+  border-color: var(--lg-purple);
+  color: #FFFFFF;
+}
+.lg-chip__dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: currentColor;
+  opacity: 0.45;
+}
+.lg-chip[aria-pressed="true"] .lg-chip__dot {
+  opacity: 1;
+}
+
+.lg-sheet-wrap {
+  padding: 18px;
+  background: var(--lg-surface-2);
+}
+.lg-sheet {
+  border-radius: 14px;
+  background: var(--lg-surface);
+  border: 1px solid var(--lg-line);
+  padding: 18px 20px;
+  transition: background-color 0.25s;
+}
+.lg-sheet__head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--lg-line);
+  margin-bottom: 14px;
+}
+.lg-sheet__head b {
+  display: block;
+  font-size: 14.5px;
+  color: var(--lg-ink);
+}
+.lg-sheet__head span {
+  display: block;
+  font-size: 12px;
+  color: var(--lg-ink-3);
+  margin-top: 2px;
+}
+.lg-date-div {
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--lg-ink-3);
+  margin: 0 0 12px;
+}
+.lg-msgs {
+  display: grid;
+  gap: 11px;
+}
+.lg-msg {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--lg-line);
+  background: var(--lg-bg);
+  transition: border-color 0.2s, background-color 0.2s, border-radius 0.2s;
+}
+.lg-msg__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 10px;
+  font-size: 12px;
+  margin-bottom: 4px;
+}
+.lg-msg__who {
+  font-weight: 700;
+  color: var(--lg-ink);
+}
+.lg-msg__handle {
+  font-family: var(--mono);
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--lg-purple-ink);
+  margin-left: 6px;
+}
+.lg-msg__time {
+  font-family: var(--mono);
+  font-size: 11.5px;
+  color: var(--lg-ink-3);
+}
+.lg-msg__body {
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--lg-ink);
+}
+.lg-msg__photo {
+  margin-top: 8px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: var(--lg-surface);
+  border: 1px dashed var(--lg-line-2);
+  font-size: 12px;
+  color: var(--lg-ink-2);
+}
+.lg-msg__photo-thumb {
+  width: 34px;
+  height: 34px;
+  border-radius: 6px;
+  background: var(--lg-purple-soft);
+  color: var(--lg-purple-ink);
+  display: grid;
+  place-items: center;
+  flex: none;
+}
+.lg-msg__photo-thumb svg {
+  width: 17px;
+  height: 17px;
+}
+/* Toggle states on the interactive sheet */
+.lg-sheet[data-numbers="off"] .lg-msg__handle { display: none; }
+.lg-sheet[data-times="off"] .lg-msg__time { display: none; }
+.lg-sheet[data-photos="off"] .lg-msg__photo { display: none; }
+.lg-sheet[data-style="bubbles"] .lg-msg {
+  border-radius: 18px;
+  border-color: transparent;
+  max-width: 88%;
+}
+.lg-sheet[data-style="bubbles"] .lg-msg--in {
+  background: var(--lg-surface-2);
+  justify-self: start;
+}
+.lg-sheet[data-style="bubbles"] .lg-msg--out {
+  background: var(--lg-purple);
+  color: #FFFFFF;
+  justify-self: end;
+}
+.lg-sheet[data-style="bubbles"] .lg-msg--out .lg-msg__who,
+.lg-sheet[data-style="bubbles"] .lg-msg--out .lg-msg__body { color: #FFFFFF; }
+.lg-sheet[data-style="bubbles"] .lg-msg--out .lg-msg__handle,
+.lg-sheet[data-style="bubbles"] .lg-msg--out .lg-msg__time { color: rgba(255, 255, 255, 0.82); }
+.lg-sheet[data-style="bubbles"] .lg-msg--out .lg-msg__photo {
+  background: rgba(255, 255, 255, 0.14);
+  border-color: rgba(255, 255, 255, 0.35);
+  color: #FFFFFF;
+}
+.lg-sheet[data-style="bubbles"] .lg-msg--out .lg-msg__photo-thumb {
+  background: rgba(255, 255, 255, 0.22);
+  color: #FFFFFF;
+}
+
+.lg-studio__foot {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 16px;
+  padding: 12px 18px;
+  border-top: 1px solid var(--lg-line);
+  background: var(--lg-surface);
+  font-size: 12.5px;
+  color: var(--lg-ink-3);
+}
+.lg-studio__foot strong {
+  color: var(--lg-ink);
+  font-weight: 600;
+}
+
+/* Sections */
+.lg-sec {
+  padding: 72px 0;
+  border-top: 1px solid var(--lg-line);
+}
+.lg-sec__head {
+  max-width: 720px;
+}
+.lg-sec__title {
+  margin-top: 14px;
+  font-size: clamp(30px, 3.8vw, 46px);
+  line-height: 1.08;
+}
+.lg-sec__sub {
+  margin-top: 14px;
+  font-size: 18px;
+  line-height: 1.55;
+  color: var(--lg-ink-2);
+}
+
+/* Responsive comparison ledger */
+.lg-table-wrap {
+  margin-top: 32px;
+  border-radius: 20px;
+  border: 1px solid var(--lg-line);
+  background: var(--lg-surface);
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+.lg-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 620px;
+  font-size: 15.5px;
+}
+.lg-table th, .lg-table td {
+  padding: 16px 20px;
+  text-align: left;
+  border-bottom: 1px solid var(--lg-line);
+  vertical-align: top;
+}
+.lg-table tr:last-child td { border-bottom: 0; }
+.lg-table thead th {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--lg-ink-3);
+  background: var(--lg-surface-2);
+}
+.lg-table thead th.is-hl {
+  color: var(--lg-purple-ink);
+  background: var(--lg-purple-soft);
+}
+.lg-table td.is-hl {
+  font-weight: 600;
+  color: var(--lg-ink);
+  background: rgba(124, 92, 252, 0.04);
+}
+.lg-pill-ok, .lg-pill-no {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.lg-pill-ok { background: var(--lg-green-soft); color: var(--lg-green); }
+.lg-pill-no { background: var(--lg-red-soft); color: var(--lg-red); }
+
+/* 3-step visual flow + real Mac shots */
+.lg-steps {
+  margin-top: 36px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+.lg-step {
+  padding: 24px;
+  border-radius: 20px;
+  background: var(--lg-surface);
+  border: 1px solid var(--lg-line);
+  transition: transform 0.25s var(--bounce), border-color 0.2s;
+}
+.lg-step:hover {
+  transform: translateY(-3px);
+  border-color: var(--lg-purple);
+}
+.lg-step__num {
+  display: inline-grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: var(--lg-purple-soft);
+  color: var(--lg-purple-ink);
+  font-size: 15px;
+  font-weight: 700;
+}
+.lg-step h3 {
+  margin-top: 14px;
+  font-size: 19px;
+  line-height: 1.25;
+}
+.lg-step p {
+  margin-top: 8px;
+  font-size: 15.5px;
+  line-height: 1.5;
+  color: var(--lg-ink-2);
+}
+.lg-shots {
+  margin-top: 32px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+.lg-shot-card {
+  padding: 16px;
+  border-radius: 22px;
+  background: var(--lg-surface);
+  border: 1px solid var(--lg-line);
+}
+.lg-shot-card .frame__win {
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--lg-line);
+}
+.lg-shot-card figcaption {
+  margin-top: 12px;
+  font-size: 14.5px;
+  color: var(--lg-ink-2);
+}
+.lg-shot-card figcaption strong { color: var(--lg-ink); }
+
+/* Privacy & Honest Limits hairline strip */
+.lg-trust {
+  margin-top: 32px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-top: 1px solid var(--lg-line);
+  border-bottom: 1px solid var(--lg-line);
+}
+.lg-trust__item {
+  padding: 28px 24px 28px 0;
+  border-right: 1px solid var(--lg-line);
+}
+.lg-trust__item:not(:first-child) { padding-left: 24px; }
+.lg-trust__item:last-child { border-right: 0; padding-right: 0; }
+.lg-trust__ic {
+  display: inline-grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: var(--lg-purple-soft);
+  color: var(--lg-purple-ink);
+}
+.lg-trust__ic svg { width: 20px; height: 20px; }
+.lg-trust__item h3 { margin-top: 14px; font-size: 19px; }
+.lg-trust__item p { margin-top: 8px; font-size: 15.5px; line-height: 1.55; color: var(--lg-ink-2); }
+.lg-trust__item a { color: var(--lg-purple-ink); font-weight: 600; }
+
+/* Pricing 2-tier split */
+.lg-pricing {
+  margin-top: 34px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 20px;
+  align-items: stretch;
+}
+.lg-plan {
+  display: flex;
+  flex-direction: column;
+  padding: 32px;
+  border-radius: 24px;
+  background: var(--lg-surface);
+  border: 1px solid var(--lg-line);
+}
+.lg-plan--best {
+  border: 2px solid var(--lg-purple);
+  box-shadow: var(--lg-shadow);
+}
+.lg-plan__tag {
+  display: inline-flex;
+  align-self: flex-start;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: var(--lg-purple-soft);
+  color: var(--lg-purple-ink);
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.lg-plan h3 { margin-top: 14px; font-size: 24px; }
+.lg-plan__price {
+  margin-top: 12px;
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+.lg-plan__price b {
+  font-size: 48px;
+  line-height: 1;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  color: var(--lg-ink);
+}
+.lg-plan__price span { font-size: 15px; color: var(--lg-ink-3); }
+.lg-plan__desc { margin-top: 10px; font-size: 15.5px; color: var(--lg-ink-2); }
+.lg-plan__list {
+  list-style: none;
+  padding: 0;
+  margin: 22px 0 28px;
+  display: grid;
+  gap: 10px;
+  font-size: 15.5px;
+  color: var(--lg-ink);
+}
+.lg-plan__list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+.lg-plan__list svg {
+  width: 18px;
+  height: 18px;
+  margin-top: 2px;
+  color: var(--lg-purple-ink);
+  flex: none;
+}
+.lg-plan .btn { margin-top: auto; width: 100%; }
+.lg-trial-strip {
+  margin-top: 18px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 20px;
+  padding: 18px 24px;
+  border-radius: 18px;
+  background: var(--lg-surface-2);
+  border: 1px solid var(--lg-line);
+  font-size: 15.5px;
+  color: var(--lg-ink-2);
+}
+.lg-trial-strip strong { color: var(--lg-ink); }
+
+/* FAQ + Links */
+.lg-faq {
+  margin-top: 28px;
+  display: grid;
+  gap: 12px;
+}
+.lg-faq details {
+  border-radius: 16px;
+  border: 1px solid var(--lg-line);
+  background: var(--lg-surface);
+  padding: 18px 22px;
+}
+.lg-faq summary {
+  cursor: pointer;
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--lg-ink);
+}
+.lg-faq p {
+  margin-top: 10px;
+  font-size: 15.5px;
+  line-height: 1.55;
+  color: var(--lg-ink-2);
+}
+.lg-related {
+  margin-top: 32px;
+  padding: 22px 24px;
+  border-radius: 18px;
+  background: var(--lg-surface);
+  border: 1px solid var(--lg-line);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  align-items: center;
+  font-size: 14.5px;
+  color: var(--lg-ink-2);
+}
+.lg-related strong { color: var(--lg-ink); }
+.lg-related a { color: var(--lg-purple-ink); font-weight: 600; }
+
+@media (max-width: 960px) {
+  .lg-hero { padding: 104px 0 56px; }
+  .lg-hero__grid, .lg-steps, .lg-shots, .lg-trust, .lg-pricing { grid-template-columns: 1fr; }
+  .lg-trust__item { padding: 22px 0; border-right: 0; border-bottom: 1px solid var(--lg-line); }
+  .lg-trust__item:not(:first-child) { padding-left: 0; }
+  .lg-trust__item:last-child { border-bottom: 0; }
+}
+@media (max-width: 720px) {
+  .lg-table-wrap { overflow-x: visible; background: transparent; border: 0; border-radius: 0; }
+  .lg-table { min-width: 0; display: block; }
+  .lg-table thead { display: none; }
+  .lg-table tbody { display: grid; gap: 12px; }
+  .lg-table tr {
+    display: grid;
+    gap: 8px;
+    padding: 16px;
+    border-radius: 16px;
+    background: var(--lg-surface);
+    border: 1px solid var(--lg-line);
+  }
+  .lg-table td {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px 10px;
+    padding: 6px 0;
+    border-bottom: 1px solid var(--lg-line);
+    font-size: 14.5px;
+  }
+  .lg-table td:first-child {
+    padding-top: 0;
+    padding-bottom: 10px;
+    font-size: 15.5px;
+  }
+  .lg-table td:last-child { border-bottom: 0; padding-bottom: 0; }
+  .lg-table td[data-label]::before {
+    content: attr(data-label);
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--lg-ink-3);
+  }
+  .lg-table td.is-hl {
+    padding: 10px 12px;
+    border-radius: 12px;
+    background: var(--lg-purple-soft);
+    border-bottom: 0;
+  }
+  .lg-table td.is-hl::before { color: var(--lg-purple-ink); }
+}
+@media (max-width: 540px) {
+  .lg-hero__cta .btn { width: 100%; }
+  .lg-plan { padding: 24px 20px; }
+  .lg-sheet { padding: 14px; }
+  .lg-toggles { padding: 12px 14px; }
+}
+</style>
+
+<main id="main" class="legal-page">
+
+<section class="hero lg-hero" id="top">
+  <div class="wrap lg-hero__grid">
+    <div>
+      <p class="lg-eyebrow">For legal, divorce, HR &amp; small claims</p>
+      <h1>Export iMessage and WhatsApp chats as a <em>dated PDF transcript.</em></h1>
+      <p class="lg-hero__lede">Every message shown with exact timestamps, real phone numbers and inline photos, exported 100% offline on your Mac. Try every feature free for 14 days, then pay once.</p>
+      <div class="lg-hero__cta">
+        <a class="btn btn--big lg-btn-primary buy magnet" href="{{FOREVER}}">{{icon:doc}}<span class="btn__two">Buy Textlore Forever, $79<small>2 Macs · Every future version · 1-time</small></span></a>
+        <a class="btn btn--big lg-btn-ghost download magnet" href="{{DOWNLOAD}}">{{icon:apple}}<span class="btn__two">Download free trial<small>14 days · No account or card</small></span></a>
+      </div>
+      <p class="lg-alt-price">Only need version 1.x updates? <a class="buy" href="{{BUY}}">Standard licence is ${{LADDER_PRICE}} once</a> (2 Macs, not a subscription).</p>
+      <div class="lg-req-bar" aria-label="Requirements and privacy">
+        <span>{{icon:laptop}}Requires macOS 26+ on Mac</span>
+        <span>{{icon:bubble}}iMessage, SMS &amp; WhatsApp for Mac</span>
+        <span>{{icon:lock}}100% offline, 0 cloud uploads</span>
+      </div>
+    </div>
+
+    <div class="lg-studio" aria-label="Interactive court transcript export preview">
+      <div class="lg-studio__bar">
+        <span class="lg-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="lg-studio__title">Exhibit_Jordan_Ellis_Oct2026.pdf</span>
+        <span class="lg-studio__badge">Live PDF Preview</span>
+      </div>
+      <div class="lg-toggles" role="group" aria-label="Toggle PDF export options">
+        <button class="lg-chip" type="button" data-toggle="numbers" aria-pressed="true"><span class="lg-chip__dot" aria-hidden="true"></span>Phone numbers</button>
+        <button class="lg-chip" type="button" data-toggle="times" aria-pressed="true"><span class="lg-chip__dot" aria-hidden="true"></span>Exact timestamps</button>
+        <button class="lg-chip" type="button" data-toggle="style" aria-pressed="true"><span class="lg-chip__dot" aria-hidden="true"></span>Plain transcript</button>
+        <button class="lg-chip" type="button" data-toggle="photos" aria-pressed="true"><span class="lg-chip__dot" aria-hidden="true"></span>Inline photos</button>
+      </div>
+      <div class="lg-sheet-wrap">
+        <div class="lg-sheet" id="lg-sheet" data-numbers="on" data-times="on" data-style="plain" data-photos="on">
+          <div class="lg-sheet__head">
+            <div>
+              <b>Conversation Transcript: Jordan Ellis</b>
+              <span>Source: iMessage &amp; SMS · Exported locally on Mac</span>
+            </div>
+            <div>
+              <b>Range: 14 Oct 2026</b>
+              <span>3 messages · 1 attachment</span>
+            </div>
+          </div>
+          <p class="lg-date-div">Wednesday, 14 October 2026</p>
+          <div class="lg-msgs">
+            <div class="lg-msg lg-msg--in">
+              <div class="lg-msg__meta">
+                <span><span class="lg-msg__who">Jordan Ellis</span><span class="lg-msg__handle">+1 (555) 014-2891</span></span>
+                <span class="lg-msg__time">14 Oct 2026, 09:14:22 AM</span>
+              </div>
+              <div class="lg-msg__body">Walkthrough is done and keys are handed back. I will wire the full $2,400 security deposit by Friday 16 Oct at 5 PM.</div>
+            </div>
+            <div class="lg-msg lg-msg--out">
+              <div class="lg-msg__meta">
+                <span><span class="lg-msg__who">Your name</span><span class="lg-msg__handle">+1 (555) 019-4402</span></span>
+                <span class="lg-msg__time">14 Oct 2026, 09:16:05 AM</span>
+              </div>
+              <div class="lg-msg__body">Confirmed. Here is the signed inspection checklist with zero deductions noted.</div>
+              <div class="lg-msg__photo">
+                <span class="lg-msg__photo-thumb">{{icon:photo}}</span>
+                <span><strong>IMG_4812_walkthrough_signed.jpg</strong><br>Full resolution photo embedded in PDF</span>
+              </div>
+            </div>
+            <div class="lg-msg lg-msg--in">
+              <div class="lg-msg__meta">
+                <span><span class="lg-msg__who">Jordan Ellis</span><span class="lg-msg__handle">+1 (555) 014-2891</span></span>
+                <span class="lg-msg__time">14 Oct 2026, 09:18:41 AM</span>
+              </div>
+              <div class="lg-msg__body">Received, thank you. Wire goes out Friday afternoon.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="lg-studio__foot">
+        <span>Sample preview. Real exports also support <strong>CSV, HTML &amp; Markdown</strong>.</span>
+        <span><strong>0 bytes</strong> leave your Mac</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="lg-sec" id="compare">
+  <div class="wrap">
+    <div class="lg-sec__head">
+      <p class="lg-eyebrow">Why screenshots fall short</p>
+      <h2 class="lg-sec__title rise">Built for clean, complete records <em>in 1 export.</em></h2>
+      <p class="lg-sec__sub rise">Screenshots cut off context and hide phone numbers. Apple Messages Print skips timestamps on individual texts. Textlore exports the entire date range cleanly.</p>
+    </div>
+    <div class="lg-table-wrap rise">
+      <table class="lg-table">
+        <thead>
+          <tr>
+            <th scope="col">What your lawyer or court asks for</th>
+            <th scope="col">Phone screenshots</th>
+            <th scope="col">Mac Messages Print</th>
+            <th scope="col" class="is-hl">Textlore for Mac</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Exact date and time on every message</strong></td>
+            <td data-label="Screenshots"><span class="lg-pill-no">Missing</span> Swipe required</td>
+            <td data-label="Messages Print"><span class="lg-pill-no">Grouped only</span> Gaps between times</td>
+            <td class="is-hl" data-label="Textlore for Mac"><span class="lg-pill-ok">Included</span> Every message stamped</td>
+          </tr>
+          <tr>
+            <td><strong>Real phone number or email shown</strong></td>
+            <td data-label="Screenshots"><span class="lg-pill-no">Hidden</span> Contact nickname only</td>
+            <td data-label="Messages Print"><span class="lg-pill-no">Hidden</span> Contact name only</td>
+            <td class="is-hl" data-label="Textlore for Mac"><span class="lg-pill-ok">1 switch</span> Show full numbers &amp; emails</td>
+          </tr>
+          <tr>
+            <td><strong>Months or years of unbroken context</strong></td>
+            <td data-label="Screenshots"><span class="lg-pill-no">Manual</span> Hundreds of images</td>
+            <td data-label="Messages Print"><span class="lg-pill-no">Unreliable</span> Only scrolled text prints</td>
+            <td class="is-hl" data-label="Textlore for Mac"><span class="lg-pill-ok">Instant</span> Pick exact date range</td>
+          </tr>
+          <tr>
+            <td><strong>iMessage, SMS and WhatsApp together</strong></td>
+            <td data-label="Screenshots"><span class="lg-pill-no">Separate</span> Manual stitching</td>
+            <td data-label="Messages Print"><span class="lg-pill-no">No WhatsApp</span> Messages only</td>
+            <td class="is-hl" data-label="Textlore for Mac"><span class="lg-pill-ok">Both</span> Messages + WhatsApp for Mac</td>
+          </tr>
+          <tr>
+            <td><strong>CSV spreadsheet for sorting timelines</strong></td>
+            <td data-label="Screenshots"><span class="lg-pill-no">No</span> Images only</td>
+            <td data-label="Messages Print"><span class="lg-pill-no">No</span> PDF only</td>
+            <td class="is-hl" data-label="Textlore for Mac"><span class="lg-pill-ok">Included</span> PDF, CSV, HTML &amp; plain text</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="lg-sec" id="how">
+  <div class="wrap">
+    <div class="lg-sec__head">
+      <p class="lg-eyebrow">3 steps on your Mac</p>
+      <h2 class="lg-sec__title rise">From raw chats to a printable PDF <em>in under 3 minutes.</em></h2>
+    </div>
+    <div class="lg-steps">
+      <div class="lg-step rise">
+        <span class="lg-step__num">1</span>
+        <h3>Import locally, read-only</h3>
+        <p>Open Textlore on macOS 26+ and turn on Full Disk Access once. About 100,000 messages import in under 1 minute without changing your Messages database.</p>
+      </div>
+      <div class="lg-step rise" style="--rd:.06s">
+        <span class="lg-step__num">2</span>
+        <h3>Filter the exact date range</h3>
+        <p>Search by person, keyword, or date (such as <code>before:</code>, <code>after:</code>, or <code>has:photo</code>) and pick the full thread or exact dates with surrounding context.</p>
+      </div>
+      <div class="lg-step rise" style="--rd:.12s">
+        <span class="lg-step__num">3</span>
+        <h3>Switch on numbers &amp; export</h3>
+        <p>Choose PDF Plain Transcript, switch on phone numbers, timestamps and full photos, verify the live preview, and save straight to Finder.</p>
+      </div>
+    </div>
+    <div class="lg-shots rise">
+      <figure class="lg-shot-card" data-scheme="auto">
+        <div class="frame__win">{{shothero:export-options|(max-width: 960px) calc(100vw - 32px), 560px|Textlore export options showing PDF transcript mode, timestamps, phone numbers and a live preview.}}</div>
+        <figcaption><strong>Live export controls:</strong> switch between plain transcript and bubble view, turn on real phone numbers, and verify every page before saving.</figcaption>
+      </figure>
+      <figure class="lg-shot-card" data-scheme="auto">
+        <div class="frame__win">{{shothero:export-confirmation|(max-width: 960px) calc(100vw - 32px), 560px|Textlore export confirmation showing page count, date range, file size and Finder shortcut.}}</div>
+        <figcaption><strong>Instant verification summary:</strong> see exact message count, date range, file size and included metadata the moment your PDF saves.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="lg-sec" id="privacy">
+  <div class="wrap">
+    <div class="lg-sec__head">
+      <p class="lg-eyebrow">Privacy &amp; honest limits</p>
+      <h2 class="lg-sec__title rise">Sensitive messages stay on <em>your Mac alone.</em></h2>
+    </div>
+    <div class="lg-trust rise">
+      <div class="lg-trust__item">
+        <span class="lg-trust__ic">{{icon:lock}}</span>
+        <h3>100% offline processing</h3>
+        <p>Textlore has no account, no cloud server and no app analytics. It only checks your Gumroad licence key and app updates. Zero message text ever leaves your Mac.</p>
+      </div>
+      <div class="lg-trust__item">
+        <span class="lg-trust__ic">{{icon:shield}}</span>
+        <h3>Strictly read-only archive</h3>
+        <p>Textlore copies your local Messages and WhatsApp databases into its own private folder and never writes back. It also keeps local copies of photos before macOS clears space.</p>
+      </div>
+      <div class="lg-trust__item">
+        <span class="lg-trust__ic">{{icon:help}}</span>
+        <h3>Know the limits before you buy</h3>
+        <p>Textlore requires <strong>macOS 26+</strong> and reads texts synced to your Mac. It does not run on Windows or read USB iPhone backups directly. If your texts are only on an iPhone, read our honest <a href="/compare/textlore-vs-decipher-textmessage/">Decipher TextMessage</a> and <a href="/compare/textlore-vs-imazing/">iMazing</a> comparisons.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="lg-sec" id="pricing">
+  <div class="wrap">
+    <div class="lg-sec__head">
+      <p class="lg-eyebrow">Simple 1-time pricing</p>
+      <h2 class="lg-sec__title rise">Try free for 14 days. <em>No subscription.</em></h2>
+      <p class="lg-sec__sub rise">Every export feature works in the 14-day free trial with no account and no card. Buy once if Textlore saves you hours on your case.</p>
+    </div>
+    <div class="lg-pricing rise">
+      <div class="lg-plan lg-plan--best">
+        <span class="lg-plan__tag">Best for ongoing cases &amp; long-term records</span>
+        <h3>Textlore Forever</h3>
+        <div class="lg-plan__price"><b>$79</b><span>paid once · 2 Macs</span></div>
+        <p class="lg-plan__desc">The complete app plus every future major version included forever. Built for people and small practices keeping multi-year message records.</p>
+        <ul class="lg-plan__list">
+          <li>{{icon:check}}Unlimited PDF, CSV, HTML, Markdown &amp; plain text exports</li>
+          <li>{{icon:check}}iMessage, SMS and WhatsApp for Mac included</li>
+          <li>{{icon:check}}Permanent local archive for messages and attachments</li>
+          <li>{{icon:check}}Every 1.x, 2.0 and future major version included at $0 extra</li>
+          <li>{{icon:check}}1 licence covers 1 person on 2 Macs</li>
+        </ul>
+        <a class="btn btn--big lg-btn-primary buy magnet" href="{{FOREVER}}">Buy Textlore Forever, $79</a>
+      </div>
+      <div class="lg-plan">
+        <span class="lg-plan__tag">1-time case export</span>
+        <h3>Textlore Standard</h3>
+        <div class="lg-plan__price"><b>${{LADDER_PRICE}}</b><span>paid once · 2 Macs</span></div>
+        <p class="lg-plan__desc">All current export, search and archive features for 1 person on 2 Macs, with every version 1.x update included.</p>
+        <ul class="lg-plan__list">
+          <li>{{icon:check}}Unlimited PDF, CSV, HTML &amp; plain text exports</li>
+          <li>{{icon:check}}iMessage, SMS and WhatsApp for Mac included</li>
+          <li>{{icon:check}}Full local archive on your Mac</li>
+          <li>{{icon:check}}Every 1.x update included (2.0 is an optional upgrade)</li>
+        </ul>
+        <a class="btn btn--big lg-btn-ghost buy magnet" href="{{BUY}}">Buy Standard, ${{LADDER_PRICE}}</a>
+      </div>
+    </div>
+    <div class="lg-trial-strip rise">
+      <span><strong>Want to inspect your real PDF output first?</strong> Download the full Mac app free for 14 days. No email or card required.</span>
+      <a class="btn lg-btn-ghost download" href="{{DOWNLOAD}}">{{icon:download}}Download free trial</a>
+    </div>
+  </div>
+</section>
+
+<section class="lg-sec" id="faq">
+  <div class="wrap">
+    <div class="lg-sec__head">
+      <p class="lg-eyebrow">Questions</p>
+      <h2 class="lg-sec__title rise">Straight answers before you download.</h2>
+    </div>
+    <div class="lg-faq rise">
+      <details open>
+        <summary>Will a court accept a PDF exported from Textlore?</summary>
+        <p>Many courts and attorneys accept clean, dated PDF transcripts showing real phone numbers, full names, timestamps and surrounding context. Because evidence rules differ by court and country, Textlore is a practical export tool, not legal advice or a forensic examination. Keep your original phone and messages intact, and confirm formatting rules with your attorney or court clerk.</p>
+      </details>
+      <details>
+        <summary>Does Textlore include WhatsApp chats as well as iMessage and SMS?</summary>
+        <p>Yes. If you use WhatsApp for Mac, Textlore imports your WhatsApp chats alongside iMessage and SMS so you can search both together and export dated PDF or CSV transcripts from either source.</p>
+      </details>
+      <details>
+        <summary>My texts are on my iPhone. How do they get into Textlore on my Mac?</summary>
+        <p>Turn on <strong>Messages in iCloud</strong> and <strong>Text Message Forwarding</strong> on your iPhone so your iMessages and green SMS texts sync to Apple Messages on your Mac. Textlore reads your Mac's Messages history directly and does not read direct USB iPhone backups.</p>
+      </details>
+      <details>
+        <summary>Does it work on older macOS or Windows?</summary>
+        <p>No. Textlore requires <strong>macOS 26 or later</strong> on a Mac (Apple silicon or Intel). If you need Windows or older macOS support, use Decipher TextMessage or iMazing instead.</p>
+      </details>
+      <details>
+        <summary>Can I try it on my real messages before paying?</summary>
+        <p>Yes. Every single feature, including full PDF and CSV exports with phone numbers and timestamps, is unlocked free for 14 days with no account and no card. Because the full trial is free, licences are non-refundable once activated.</p>
+      </details>
+    </div>
+
+    <div class="lg-related rise">
+      <strong>Related guides:</strong>
+      <a href="/guides/print-text-messages-for-court/">Print texts for court</a>
+      <a href="/guides/save-text-messages-as-evidence-mac/">Save texts as evidence</a>
+      <a href="/guides/text-messages-for-divorce-custody/">Divorce &amp; custody texts</a>
+      <a href="/guides/best-imessage-app-for-lawyers/">iMessage for lawyers</a>
+      <a href="https://theusefulmedia.com/apps/app/textlore/" rel="noopener">Textlore on The Useful Apps</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<script>
+(function () {
+  var sheet = document.getElementById('lg-sheet');
+  if (!sheet) return;
+  document.querySelectorAll('.lg-chip[data-toggle]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var key = btn.getAttribute('data-toggle');
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      var next = !on;
+      btn.setAttribute('aria-pressed', next ? 'true' : 'false');
+      if (key === 'style') {
+        sheet.setAttribute('data-style', next ? 'plain' : 'bubbles');
+      } else {
+        sheet.setAttribute('data-' + key, next ? 'on' : 'off');
+      }
+    });
+  });
+})();
+</script>

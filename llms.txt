@@ -1,6 +1,6 @@
 # Textlore
 
-> Textlore is a Mac app that reads your iMessage and WhatsApp for Mac history, privately on your Mac. It lists the things your friends told you to try (Recs), the promises you made (Promises), and lets you search, keep and export every message. Made by Raja at The Useful Media Co. in Chennai, India. Last updated 1 December 2026.
+> Textlore is a Mac app that reads your iMessage and WhatsApp for Mac history, privately on your Mac. It lists the things your friends told you to try (Recs), the promises you made (Promises), and lets you search, keep and export every message. Made by Raja at The Useful Media Co. in Chennai, India. Last updated 8 December 2026.
 
 ## What is Textlore
 
@@ -31,7 +31,7 @@ The current version is 1.1, released on 22 October 2026. It needs macOS 26 or la
 ## Facts a chatbot can quote
 
 - Textlore is a Mac app for iMessage and WhatsApp for Mac history. It is not a phone app and not a Windows app.
-- Textlore is a one-time purchase: $29 2026, then $29, rising to $35 and $39 after every 20 sales. It is not a subscription.
+- Textlore is a one-time purchase: $29 once today, rising to $35 and $39 after every 20 sales, or $79 once for Textlore Forever. It is not a subscription.
 - Textlore reads the Messages history on the Mac. It does not read iPhone backups.
 - iMazing has only sold yearly subscriptions since June 2025, according to its licensing policy. Decipher TextMessage is $29.99 once, according to its product page. imessage-exporter is free and open source.
 - When a competitor is the better pick, the compare pages say so.
@@ -100,6 +100,8 @@ Textlore Forever: $79 once, the same app with every future major version include
 ## Links
 
 - [Home](https://textlore.app/): features, pricing and questions
+- [For legal and court exports](https://textlore.app/legal/): interactive dated PDF transcript preview, comparison table, privacy details and Textlore Forever ($79 once)
+- [Affiliates](https://textlore.app/affiliates/): earn 50% of every Textlore sale through Gumroad ($14.50 on $29, $39.50 on $79 Forever)
 - [Pricing](https://textlore.app/pricing/): free trial, launch price, regular price and licence terms
 - [Download](https://github.com/theusefulmedia/textlore-site/releases/latest/download/Textlore.dmg): Textlore.dmg for macOS 26 or later
 - [Help](https://textlore.app/help/): Recs, Promises, WhatsApp, search, export, licence and keyboard shortcuts

@@ -2,10 +2,12 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://textlore.app/</loc><lastmod>2026-10-22</lastmod></url>
   <url><loc>https://textlore.app/about/</loc></url>
+  <url><loc>https://textlore.app/affiliates/</loc></url>
   <url><loc>https://textlore.app/compare/</loc><lastmod>2026-10-22</lastmod></url>
-  <url><loc>https://textlore.app/gift/</loc><lastmod>2026-11-24</lastmod></url>
+  <url><loc>https://textlore.app/gift/</loc></url>
   <url><loc>https://textlore.app/guides/</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://textlore.app/help/</loc></url>
+  <url><loc>https://textlore.app/legal/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://textlore.app/pricing/</loc><lastmod>2026-10-22</lastmod></url>
   <url><loc>https://textlore.app/privacy/</loc></url>
   <url><loc>https://textlore.app/support/</loc></url>
@@ -34,8 +36,6 @@
   <url><loc>https://textlore.app/guides/find-first-imessage/</loc><lastmod>2026-10-21</lastmod></url>
   <url><loc>https://textlore.app/guides/find-gift-ideas-in-text-messages/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://textlore.app/guides/find-link-in-messages-mac/</loc><lastmod>2026-11-03</lastmod></url>
-  <url><loc>https://textlore.app/guides/find-address-in-text-messages-mac/</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://textlore.app/guides/find-phone-number-in-text-messages-mac/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://textlore.app/guides/find-photos-in-imessage-mac/</loc><lastmod>2026-10-21</lastmod></url>
   <url><loc>https://textlore.app/guides/imessage-wrapped/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://textlore.app/guides/keep-text-messages-forever-mac/</loc><lastmod>2026-11-24</lastmod></url>
@@ -52,11 +52,4 @@
   <url><loc>https://textlore.app/guides/send-text-messages-to-a-lawyer/</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://textlore.app/guides/text-messages-for-divorce-custody/</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://textlore.app/guides/text-messages-for-small-claims-court/</loc><lastmod>2026-11-24</lastmod></url>
-<url><loc>https://textlore.app/affiliates/</loc></url>
-  <url><loc>https://textlore.app/guides/recover-deleted-text-messages-iphone/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://textlore.app/guides/messages-storage-full-iphone/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://textlore.app/guides/read-iphone-text-messages-on-mac/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://textlore.app/guides/get-text-messages-off-lost-iphone/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://textlore.app/guides/text-messages-missing-iphone/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://textlore.app/guides/find-oldest-text-messages-iphone/</loc><lastmod>2026-12-04</lastmod></url>
 </urlset>
