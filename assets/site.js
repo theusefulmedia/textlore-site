@@ -271,7 +271,12 @@
       }
       a.addEventListener('click', function (e) { e.preventDefault(); sendToMac(a); });
     } else {
-      a.addEventListener('click', function () { track('download', a); });
+      a.addEventListener('click', function () {
+        track('download', a);
+        if ((a.getAttribute('href') || '').indexOf('Textlore.dmg') !== -1) {
+          showToast('<b>Downloading Textlore.dmg.</b> Want 3 quick tips + a Day-12 reminder before your 14-day trial ends? <a href="https://theusefultech.gumroad.com/l/textlore-trial-tips?wanted=true" target="_blank" rel="noopener" style="color:#FFD84D;font-weight:700;text-decoration:underline;margin-left:4px;">Get free trial tips (optional)</a>');
+        }
+      });
     }
   });
 
