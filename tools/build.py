@@ -301,8 +301,12 @@ def build(src):
     body = text[meta_block.end():]
     home = meta["path"] == "index.html"
     body = re.sub(r"\{\{icon:([\w-]+)\}\}", lambda m: icon(m.group(1)), body)
-    cut_val = LADDER["price"] * 0.5
-    cut_str = f"{int(cut_val)}" if cut_val.is_integer() else f"{cut_val:.2f}"
+    # Gumroad takes its fees first (10% + $0.50, card 2.9% + $0.30), then splits the rest 50/50 with the affiliate.
+    # Source: gumroad.com/help/article/333-affiliates-on-gumroad and 66-gumroads-fees, read 26 Dec 2026 (L-942).
+    def aff_cut(price):
+        return str(round((price * (1 - 0.129) - 0.80) * 0.5))
+    cut_str = aff_cut(LADDER["price"])
+    body = body.replace("{{cut_forever}}", aff_cut(79))
     body = body.replace("{{price}}", str(LADDER["price"])).replace("{{cut}}", cut_str)
     body = re.sub(r"\{\{shothero:([^}]+)\}\}", lambda m: shot(m, True), body)
     body = re.sub(r"\{\{shot:([^}]+)\}\}", shot, body)

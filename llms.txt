@@ -104,7 +104,7 @@ Textlore Forever: $79 once, the same app with every future major version include
 
 - [Home](https://textlore.app/): features, pricing and questions
 - [For legal and court exports](https://textlore.app/legal/): interactive dated PDF transcript preview, comparison table, privacy details and Textlore Forever ($79 once)
-- [Affiliates](https://textlore.app/affiliates/): earn 50% of every Textlore sale through Gumroad ($14.50 on $29, $39.50 on $79 Forever)
+- [Affiliates](https://textlore.app/affiliates/): earn 50% of every Textlore sale after Gumroad's fees (about $12 on $29, about $34 on $79 Forever)
 - [Pricing](https://textlore.app/pricing/): free trial, launch price, regular price and licence terms
 - [Download](https://github.com/theusefulmedia/textlore-site/releases/latest/download/Textlore.dmg): Textlore.dmg for macOS 26 or later
 - [Help](https://textlore.app/help/): Recs, Promises, WhatsApp, search, export, licence and keyboard shortcuts
