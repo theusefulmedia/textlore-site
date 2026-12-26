@@ -1,7 +1,7 @@
 <!--
 path: guides/find-first-imessage/index.html
-title: How to find the first message in an iMessage conversation on a Mac (3 ways)
-description: See the first text you and someone ever sent each other: scroll to the top in Messages, find the start date of every chat in Terminal, or jump to any date in Textlore.
+title: How to see the first message in iMessage on iPhone and Mac (4 ways)
+description: See the first text you ever sent someone. On iPhone, open the chat and keep tapping the clock. On a Mac, scroll, list start dates in Terminal, or jump to a date.
 head: guide-find-first-imessage-head.txt
 dlbar: yes
 -->
@@ -11,9 +11,9 @@ dlbar: yes
   <div class="wrap page-hero__grid">
     <div>
       <p class="eyebrow"><a href="/guides/">Guides</a></p>
-      <h1>How to find the first message in an iMessage conversation, <em>3 ways.</em></h1>
-      <p class="lede">The first thing you ever texted your partner, your best friend or your mum is still on your Mac, as long as nothing deleted it. Getting there in Messages takes patience. These are the ways to reach it faster.</p>
-      <p class="guide-meta">Updated 21 October 2026. For Messages on macOS 26 and later.</p>
+      <h1>How to see the first message in iMessage, <em>on iPhone and Mac.</em></h1>
+      <p class="lede">The first thing you ever texted your partner, your best friend or your mum is still there, as long as nothing deleted it. Here are 4 ways to reach it.</p>
+      <p class="guide-meta">Updated 26 December 2026. For Messages on iPhone, and on macOS 26 and later.</p>
     </div>
     <svg class="page-hero__art" data-rings="art" viewBox="0 0 600 600" aria-hidden="true"></svg>
   </div>
@@ -24,28 +24,41 @@ dlbar: yes
     <nav class="toc" aria-label="On this page">
       <p>On this page</p>
       <a href="#quick-answer">Quick answer</a>
-      <a href="#scroll">1. Scroll in Messages</a>
-      <a href="#terminal">2. Terminal</a>
-      <a href="#textlore">3. Textlore</a>
+      <a href="#iphone">1. On iPhone</a>
+      <a href="#scroll">2. Scroll on a Mac</a>
+      <a href="#terminal">3. Terminal</a>
+      <a href="#textlore">4. Textlore</a>
       <a href="#faq">Questions</a>
     </nav>
     <div class="prose">
 
 <section id="quick-answer">
   <h2><span class="ic">{{icon:rings}}</span>Quick answer</h2>
-  <p class="aside">Messages has no button to jump to the top. Open the conversation on your Mac and keep scrolling up, pausing while it loads older messages, until nothing more appears. First make sure <strong>Messages &gt; Settings &gt; General &gt; Keep messages</strong> is set to Forever and Messages in iCloud has finished syncing, or the oldest texts may not be on your Mac.</p>
+  <p class="aside"><strong>On iPhone:</strong> open the conversation and tap the clock at the top of the screen. Keep tapping. Each tap jumps further back, until no older messages load. <strong>On a Mac:</strong> open the conversation and keep scrolling up. Messages has no button that goes straight to the first one.</p>
   <table class="table guide-table">
     <thead><tr><th scope="col">Way</th><th scope="col">Best for</th><th scope="col">Catch</th></tr></thead>
     <tbody>
-      <tr><td>Scroll in Messages</td><td>Short or recent chats</td><td>Slow for years of history.</td></tr>
+      <tr><td>Tap the clock on iPhone</td><td>Any chat, free</td><td>Many taps for years of history.</td></tr>
+      <tr><td>Scroll on a Mac</td><td>Short or recent chats</td><td>Slow for years of history.</td></tr>
       <tr><td>Terminal</td><td>The start date of every chat, free</td><td>Technical. Shows dates, not the conversation.</td></tr>
       <tr><td>Textlore</td><td>Jumping to any date in a chat</td><td>Paid app after a 14-day free trial.</td></tr>
     </tbody>
   </table>
 </section>
 
+<section id="iphone">
+  <h2><span class="ic">{{icon:bubble}}</span>1. Tap the clock on your iPhone</h2>
+  <ol>
+    <li>Open <strong>Messages</strong> and tap the conversation.</li>
+    <li>Tap the clock at the top of the screen. The conversation jumps up and loads older messages.</li>
+    <li>Keep tapping until nothing older loads. The message at the top is the oldest one on this iPhone.</li>
+  </ol>
+  <h3>If you remember a word from it</h3>
+  <p>Go back to your list of conversations, open search and type the word with the person's name. Tap a result and the conversation opens at that message. Messages on iPhone has no search by date.</p>
+</section>
+
 <section id="scroll">
-  <h2><span class="ic">{{icon:bubble}}</span>1. Scroll to the top in Messages</h2>
+  <h2><span class="ic">{{icon:bubble}}</span>2. Scroll to the top on a Mac</h2>
   <ol>
     <li>In <strong>Messages &gt; Settings</strong>, check that <strong>General &gt; Keep messages</strong> is set to <strong>Forever</strong> and that <strong>iMessage &gt; Enable Messages in iCloud</strong> is on. If you just switched it on, give the Mac time to download your history.</li>
     <li>Click the conversation in the sidebar.</li>
@@ -61,7 +74,7 @@ dlbar: yes
 </section>
 
 <section id="terminal">
-  <h2><span class="ic">{{icon:keyboard}}</span>2. Find when every chat started, in Terminal</h2>
+  <h2><span class="ic">{{icon:keyboard}}</span>3. Find when every chat started, in Terminal</h2>
   <p>Messages keeps a date for every message in its database. One query in Terminal lists every conversation with the date of its first message, oldest first, which is a fun list on its own.</p>
   <ol>
     <li>Open <strong>System Settings &gt; Privacy &amp; Security &gt; Full Disk Access</strong> and switch on Terminal.</li>
@@ -79,7 +92,7 @@ dlbar: yes
 </section>
 
 <section id="textlore">
-  <h2><span class="ic">{{icon:rings}}</span>3. Jump to any date with Textlore</h2>
+  <h2><span class="ic">{{icon:rings}}</span>4. Jump to any date with Textlore</h2>
   <p>Textlore is a Mac app that reads your whole Messages history at once, so you can jump straight to a date instead of scrolling for minutes. It only reads: it never sends, edits or deletes a message, and nothing leaves your Mac.</p>
   <ol>
     <li><strong>Install it.</strong> Download Textlore, open it and switch on Full Disk Access when it asks. macOS keeps your Messages history in a protected folder, and this lets Textlore read it. About 100,000 messages import in under a minute.</li>
@@ -108,7 +121,7 @@ dlbar: yes
   <div class="faq__list">
     <details><summary>Is there a shortcut to scroll to the top of a conversation in Messages?</summary><div><p>No. Messages loads older messages in batches as you scroll, so there's no way to jump to the first one. Keep scrolling, or use an app that can jump to a date.</p></div></details>
     <details><summary>Why does my conversation stop at a certain date?</summary><div><p>Older messages aren't on your Mac. Keep messages may have been set to 30 Days or 1 Year, Messages in iCloud may still be syncing, or the texts were on an older phone that never synced.</p></div></details>
-    <details><summary>Can I see my first iMessage on my iPhone instead?</summary><div><p>Only by scrolling up in the conversation. Tapping the top of the screen scrolls up faster, but you still wait for each batch to load.</p></div></details>
+    <details><summary>Can I see my first iMessage on my iPhone?</summary><div><p>Yes. Open the conversation and keep tapping the clock at the top of the screen. Each tap loads an older batch, so a long chat takes a while.</p></div></details>
     <details><summary>Can I see the date a conversation started without scrolling?</summary><div><p>Yes. The Terminal query on this page lists the date of the first message in every conversation on your Mac. In Textlore, search the conversation with before: to see the oldest messages.</p></div></details>
     <details><summary>Does any of this change my messages?</summary><div><p>No. Scrolling, a copy of the database and Textlore only read your messages. Textlore never sends, edits or deletes a message.</p></div></details>
   </div>
