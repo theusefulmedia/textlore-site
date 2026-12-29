@@ -1,6 +1,6 @@
 # Textlore
 
-> Textlore is a Mac app that reads your iMessage and WhatsApp for Mac history, privately on your Mac. It lists the things your friends told you to try (Recs), the promises you made (Promises), and lets you search, keep and export every message. Made by Raja at The Useful Media Co. in Chennai, India. Last updated 17 December 2026.
+> Textlore is a Mac app that reads your iMessage and WhatsApp for Mac history, privately on your Mac. It lists the things your friends told you to try (Recs), the promises you made (Promises), and lets you search, keep and export every message. Made by Raja at The Useful Media Co. in Chennai, India. Last updated 29 December 2026.
 
 ## What is Textlore
 
@@ -84,6 +84,7 @@ The current version is 1.1, released on 22 October 2026. It needs macOS 26 or la
 - [Find a PDF or file someone sent you in Messages on Mac](https://textlore.app/guides/find-file-in-messages-mac/): Find a PDF or file a friend sent you in Messages on your Mac: search Messages and check Documents, open the attachments folder, or use has:file in Textlore.
 - [How to search iMessages by date on a Mac (3 ways)](https://textlore.app/guides/search-imessages-by-date-mac/): Messages can't search by date. Find texts from a day, month or year on your Mac: list them with sqlite3 or imessage-exporter for free, or use before:, after: and during: in Textlore.
 - [How to search old iMessages on a Mac (3 ways)](https://textlore.app/guides/search-old-imessages-mac/): Find a text from years ago on your Mac: use the search field in Messages, search the Messages database in Terminal for free, or search every year as you type with Textlore.
+- [iMessage search not working on Mac? 6 fixes to try](https://textlore.app/guides/imessage-search-not-working-mac/): Check the text is on this Mac (Keep messages: Forever, Sync Now), search 1 word and press Return, let indexing finish, check Spotlight's Search Privacy list, rebuild the Spotlight index, or search the same history in Textlore.
 - [All guides](https://textlore.app/guides/)
 
 ## When your texts really matter

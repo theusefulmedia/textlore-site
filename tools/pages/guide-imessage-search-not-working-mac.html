@@ -1,0 +1,158 @@
+<!--
+path: guides/imessage-search-not-working-mac/index.html
+title: iMessage search not working on Mac? 6 fixes to try
+description: Messages search on a Mac misses a text when it isn't on that Mac or the index isn't finished. 6 fixes in order, from Sync Now to rebuilding the Spotlight index.
+head: guide-imessage-search-not-working-mac-head.txt
+dlbar: yes
+-->
+<main id="main">
+
+<section class="page-hero guide-hero">
+  <div class="wrap page-hero__grid">
+    <div>
+      <p class="eyebrow"><a href="/guides/">Guides</a></p>
+      <h1>iMessage search not working on Mac? <em>6 fixes.</em></h1>
+      <p class="lede">When Messages can't find a text you know exists, check first that the text is on your Mac at all: set Keep messages to Forever and click Sync Now. If it is there, search for 1 word, let the Mac finish indexing, then rebuild the Spotlight index.</p>
+      <p class="guide-meta">Updated 29 December 2026. Steps checked against Apple's guides for macOS 27.</p>
+    </div>
+    <svg class="page-hero__art" data-rings="art" viewBox="0 0 600 600" aria-hidden="true"></svg>
+  </div>
+</section>
+
+<div class="doc">
+  <div class="wrap doc__grid">
+    <nav class="toc" aria-label="On this page">
+      <p>On this page</p>
+      <a href="#quick-answer">Which fix to try</a>
+      <a href="#sync">1. Sync Now</a>
+      <a href="#words">2. 1 word, then Return</a>
+      <a href="#indexing">3. Let it finish indexing</a>
+      <a href="#spotlight">4. Spotlight settings</a>
+      <a href="#reindex">5. Rebuild the index</a>
+      <a href="#textlore">6. Textlore</a>
+      <a href="#faq">Questions</a>
+    </nav>
+    <div class="prose">
+
+<section id="quick-answer">
+  <h2><span class="ic">{{icon:search}}</span>Which fix to try first</h2>
+  <table class="table guide-table">
+    <thead><tr><th scope="col">What you see</th><th scope="col">Likely reason</th><th scope="col">Start with</th></tr></thead>
+    <tbody>
+      <tr><td>Recent texts show up, old ones don't</td><td>The old texts aren't on this Mac</td><td><a href="#sync">Fix 1</a></td></tr>
+      <tr><td>Your iPhone finds it, your Mac doesn't</td><td>Messages in iCloud is off or still syncing</td><td><a href="#sync">Fix 1</a></td></tr>
+      <tr><td>A phrase finds nothing</td><td>The words don't match the message</td><td><a href="#words">Fix 2</a></td></tr>
+      <tr><td>It broke after an update or on a new Mac</td><td>Indexing isn't finished</td><td><a href="#indexing">Fix 3</a></td></tr>
+      <tr><td>Spotlight never shows texts</td><td>Messages is off, or your disk is excluded</td><td><a href="#spotlight">Fix 4</a></td></tr>
+      <tr><td>A text you can scroll to never appears</td><td>The index may be damaged</td><td><a href="#reindex">Fix 5</a></td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section id="sync">
+  <h2><span class="ic">{{icon:cloud}}</span>1. Check your old texts are on this Mac</h2>
+  <p>This is the first thing to rule out, because Messages can only search the texts stored on this Mac.</p>
+  <ol>
+    <li>Open <strong>Messages &gt; Settings &gt; General</strong> and set Keep messages to <strong>Forever</strong>. If it was on 30 Days or 1 Year, older texts were already removed from this Mac.</li>
+    <li>Go to <strong>Messages &gt; Settings &gt; iMessage</strong>, check that Enable Messages in iCloud is on, then click <strong>Sync Now</strong>.</li>
+    <li>On your iPhone, open <strong>Settings &gt; [your name] &gt; iCloud &gt; See All &gt; Messages in iCloud</strong> and check that Use on this iPhone is on.</li>
+  </ol>
+  <p>If the text is on your iPhone but not on your Mac after the sync finishes, search on the iPhone. More on this in <a href="/guides/save-text-messages-iphone-to-mac/">how to get your iPhone texts onto your Mac</a>.</p>
+</section>
+
+<section id="words">
+  <h2><span class="ic">{{icon:search}}</span>2. Search for 1 word, then press Return</h2>
+  <p>Messages looks for the words you type, so a half-remembered sentence can come back empty while 1 word from it works.</p>
+  <ol>
+    <li>Click the search field at the top of the sidebar, delete what is there and type 1 word you are sure was in the message.</li>
+    <li>Press <strong>Return</strong>. The suggestions that show while you type are a short list. Return shows the full results, grouped into conversations, links, photos, locations and documents.</li>
+    <li>Too many results? Add a second word, or pick a filter below the search field.</li>
+  </ol>
+  <p>If you know the person or the date better than the words, see <a href="/guides/search-imessages-from-one-person-mac/">searching 1 person</a> and <a href="/guides/search-imessages-by-date-mac/">searching by date</a>.</p>
+</section>
+
+<section id="indexing">
+  <h2><span class="ic">{{icon:refresh}}</span>3. Give your Mac time to finish indexing</h2>
+  <p>After a macOS update, on a new Mac or right after a big Messages sync, results can be missing for a while. Apple says its Spotlight index covers text messages and updates again after a software update.</p>
+  <ol>
+    <li>Press <kbd>⌘Space</kbd>. If your Mac is still indexing, a progress indicator shows at the top of the Spotlight window.</li>
+    <li>Leave the Mac plugged in, on Wi-Fi and not in use. Apple lists those 3 conditions for faster indexing and says it can take hours or even days.</li>
+  </ol>
+</section>
+
+<section id="spotlight">
+  <h2><span class="ic">{{icon:install}}</span>4. Check Spotlight can see Messages</h2>
+  <p>Spotlight is a second way to find a text, and it has its own switch for each app.</p>
+  <ol>
+    <li>Open System Settings and click Spotlight in the sidebar (Siri &amp; Spotlight on older versions).</li>
+    <li>Under <strong>Results from Apps</strong>, check that Messages is on.</li>
+    <li>Click <strong>Search Privacy</strong> at the bottom. If your disk or your Library folder is on that list, select it and click the remove button (-).</li>
+  </ol>
+</section>
+
+<section id="reindex">
+  <h2><span class="ic">{{icon:wrench}}</span>5. Rebuild the Spotlight index</h2>
+  <p>Apple gives these steps for stubborn Spotlight problems. Its page doesn't say whether the search field inside Messages uses the same index, so try this after the first 4 fixes. It doesn't touch your messages.</p>
+  <ol>
+    <li>Open <strong>System Settings &gt; Spotlight &gt; <strong>Search Privacy</strong></strong>.</li>
+    <li>Click the add button (+), pick <strong>Macintosh HD</strong> and add it to the list.</li>
+    <li>Wait a few seconds, select <strong>Macintosh HD</strong> in the list and click the remove button (-).</li>
+    <li>Click <strong>Done</strong> and quit System Settings. Your Mac now indexes the whole disk again, so do this in the evening and leave it plugged in.</li>
+  </ol>
+  <p>Restart the Mac once it has finished, then try the same word in Messages again.</p>
+</section>
+
+<section id="textlore">
+  <h2><span class="ic">{{icon:search}}</span>6. Search with Textlore instead</h2>
+  <p>If Messages search keeps letting you down, search the same history in another app. Textlore is a Mac app that reads your Messages history into its own archive and searches that as you type, with filters for people, dates and photos. It only reads: it never sends, edits or deletes a message, and nothing leaves your Mac.</p>
+  <ol>
+    <li><strong>Install it.</strong> Download Textlore, open it and switch on Full Disk Access when it asks. macOS keeps your Messages history in a protected folder, and this lets Textlore read it. About 100,000 messages import in under a minute.</li>
+    <li><strong>Press</strong> <kbd>⌘F</kbd> <strong>and type.</strong> Results narrow with every letter and your words are lit up in amber. Use <kbd>↑</kbd> and <kbd>↓</kbd> to move through them and <kbd>Return</kbd> to open the conversation at that message.</li>
+  </ol>
+  <div class="showcase" data-scheme="auto"><div class="frame__win">{{shot:search|(max-width: 960px) calc(100vw - 32px), 760px|Search in Textlore, with the match lit up in amber in its conversation.}}</div></div>
+  <ol start="3">
+    <li><strong>Narrow it down with search words.</strong> <code>from:Jordan</code> finds what Jordan sent you, <code>in:Family</code> searches one group, <code>before:2023</code> and <code>after:march 2021</code> set dates, <code>has:photo</code> or <code>has:link</code> finds messages that came with one, <code>is:sent</code> finds only yours, and quotes find an exact phrase such as <code>&quot;see you soon&quot;</code>.</li>
+    <li><strong>Search from anywhere.</strong> Press <kbd>⌥Space</kbd> in any app and a small search bar floats over your work. Pick a result and Textlore opens at that message.</li>
+  </ol>
+  <p>If nothing matches, Textlore suggests a spelling it did find. When you can't remember the words at all, Ask AI on Macs with Apple Intelligence answers questions such as “When did we book the cabin?” with Apple's on-device model, and lists the messages it used.</p>
+  <p>It can only find texts that reached this Mac, so do fix 1 first. After that it keeps its own copy, so a text stays searchable even after Messages deletes it. Fixes 1 to 5 cost nothing. Textlore is a paid app after a 14-day free trial. See <a href="/help/#searching">Searching in Help</a> for every search word.</p>
+  <div class="guide-cta">
+    <img src="/img/icon-192.webp" width="64" height="64" alt="" loading="lazy">
+    <div class="guide-cta__text">
+      <b>Search every year of your messages in a few minutes.</b>
+      <span>Every feature is free for 14 days. No account, no email, no card.</span>
+    </div>
+    <div class="btns">
+      <a class="btn btn--big download magnet" href="{{DOWNLOAD}}">{{icon:apple}}<span class="btn__two">Download free<small>14 days, no account</small></span></a>
+      <a class="btn btn--big btn--amber btn--shine buy magnet" href="{{BUY}}"><span class="btn__two"><span>{{lp:Buy Textlore, <s>$39</s> $20|Buy Textlore, $39}}</span><small>{{lp:Launch price until 28 October|Once, for 2 Macs}}</small></span></a>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="guide-faq faq">
+  <h2><span class="ic">{{icon:help}}</span>Questions</h2>
+  <div class="faq__list">
+    <details><summary>Why did iMessage search stop working after a macOS update?</summary><div><p>Your Mac may still be indexing. Apple says Spotlight indexes the device again after a software update or upgrade, and that it can take hours or even days. Leave the Mac plugged in, on Wi-Fi and not in use, then search again.</p></div></details>
+    <details><summary>Why can my iPhone find a text that my Mac can't?</summary><div><p>The text probably isn't on your Mac. Check that Messages in iCloud is on for both devices, click Sync Now in Messages &gt; Settings &gt; iMessage, and set Keep messages to Forever.</p></div></details>
+    <details><summary>Will rebuilding the Spotlight index delete my messages?</summary><div><p>No. It clears and rebuilds the search index. Your conversations stay in Messages.</p></div></details>
+    <details><summary>Can Messages find a text I deleted?</summary><div><p>Look in Recently Deleted first. Once a text is gone from there, Messages can't find it. Textlore can, if it imported the text before you deleted it. The guide on <a href="/guides/recover-deleted-text-messages-iphone/">recovering deleted texts</a> covers what is still possible.</p></div></details>
+  </div>
+  <p>Apple's own pages: <a href="https://support.apple.com/en-us/102321" rel="noopener">Spotlight indexing and search results</a> and <a href="https://support.apple.com/guide/messages/search-for-a-conversation-icht6d66aae3/mac" rel="noopener">searching in Messages on Mac</a>.</p>
+</section>
+    </div>
+  </div>
+</div>
+
+<section class="final" aria-labelledby="final-title">
+  <svg class="final__rings" data-rings="final" viewBox="0 0 600 600" aria-hidden="true"></svg>
+  <div class="wrap">
+    <h2 id="final-title" class="rise">Find the text <em>Messages missed.</em></h2>
+    <p class="rise">Download Textlore and search every year of your Messages history. Free for 14 days.</p>
+    <div class="btns rise">
+      <a class="btn btn--big btn--amber btn--shine download magnet" href="{{DOWNLOAD}}">{{icon:apple}}<span class="btn__two">Download free<small>14 days, no account</small></span></a>
+      <a class="btn btn--big btn--ghost buy magnet" href="{{BUY}}">{{lp:Buy Textlore, $29|Buy Textlore, $39}}</a>
+    </div>
+  </div>
+</section>
+
+</main>
