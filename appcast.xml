@@ -6,38 +6,23 @@
     <description>Textlore updates</description>
     <language>en</language>
     <item>
-      <title>Version 1.1.1</title>
-      <pubDate>Thu, 22 Oct 2026 04:51:54 +0000</pubDate>
-      <sparkle:version>82</sparkle:version>
-      <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
+      <title>Version 1.1.2</title>
+      <pubDate>Wed, 30 Dec 2026 16:22:04 +0000</pubDate>
+      <sparkle:version>84</sparkle:version>
+      <sparkle:shortVersionString>1.1.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
-<h2>Textlore 1.1.1: smoother first run and many small fixes</h2>
-<p>A free update with fixes from our first-time-user test.</p>
-<h3>First run</h3>
+<h2>Textlore 1.1.2: PDF exports that never cut anything off</h2>
+<p>A free update that fixes PDF exports.</p>
 <ul>
-  <li>"Show me my story" now opens Your Lore and plays your story, then points you to Recs and Promises.</li>
-  <li>A Mac with no Messages history now says how to get it (sign in to Messages and switch on Messages in iCloud), and you can start with WhatsApp for Mac alone.</li>
-  <li>The setup screen is tidier, and its picture no longer shows another app switched on.</li>
-</ul>
-<h3>Around the app</h3>
-<ul>
-  <li>One-time tips sit next to what they describe and never cover a page.</li>
-  <li>The sidebar's trial note, trial pill and Settings always fit the window.</li>
-  <li>The Years list shows each chat's last message from that year, and the date filter says the year.</li>
-  <li>Day headings stay pinned at the top of a conversation as you scroll.</li>
-  <li>SMS chats are labelled SMS, and the Recs count says "to try".</li>
-  <li>Search suggestions count the right messages, keep the season in "during:summer 2024", and "Did you mean" picks the word you meant.</li>
-  <li>Ask AI keeps straight who said what, and answers about recs and promises link to those pages with their messages.</li>
-  <li>Export shows only the options each format uses, fits the window, and Save panels open on the Textlore window.</li>
-  <li>The share studio's 16:9 card fits the window.</li>
-  <li>New File and Edit menu items for Export, Jump to Date, Find Next and Select.</li>
-  <li>Reduce Motion takes effect at once, and VoiceOver reads more controls clearly.</li>
-  <li>The licence sheet takes a key from a link even when it is already open, and helps you find your key if it does not match.</li>
+  <li>A long message, or a message with several photos, now carries on to the next page. Before, the part past the page edge was missing. If a PDF you made earlier has a photo or message cut at the bottom of a page, export it again.</li>
+  <li>A tall photo or screenshot always fits on its page.</li>
+  <li>A date heading stays with its first message.</li>
+  <li>Dates such as 2026-02-13 are no longer hidden as phone numbers.</li>
 </ul>
 <p>Everything stays on your Mac, and Textlore only reads.</p>
       ]]></description>
-      <enclosure url="https://github.com/theusefulmedia/textlore-site/releases/download/v1.1.1/Textlore-1.1.1.dmg" type="application/octet-stream" sparkle:edSignature="HlWxi9A0OhtMtLRNuFX/OHwdwob12STWqTOX2wmfwUMnBnvMPFIUNnrzHvqBOQ7s7ze9Dujvd4FZexF/9wgCDw==" length="10151692" />
+      <enclosure url="https://github.com/theusefulmedia/textlore-site/releases/download/v1.1.2/Textlore-1.1.2.dmg" type="application/octet-stream" sparkle:edSignature="c/5Lqw0rjn4CA5vgySePYAHDCGTgKMty4xlYrHid7cIVDaC9GiGbBjV//2Jal86iuU+WgMMYehUxe1KIoJliBQ==" length="10165868" />
     </item>
   </channel>
 </rss>
