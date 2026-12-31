@@ -94,7 +94,7 @@ The current version is 1.1, released on 22 October 2026. It needs macOS 26 or la
 - [How to keep a record of harassing texts](https://textlore.app/guides/document-harassing-text-messages/): Block, keep and export the record without reading it again.
 - [Text messages for small claims court](https://textlore.app/guides/text-messages-for-small-claims-court/): Find the deposit, invoice and promise messages and export them.
 - [How to save text messages from someone who died](https://textlore.app/guides/save-text-messages-from-someone-who-died/): The 1 setting to change now, then keep the whole conversation.
-- [Turn a loved one's texts into a keepsake book](https://textlore.app/guides/print-text-messages-as-a-book/): A clean bubble-style PDF with photos, ready to print.
+- [Turn your texts into a printed book](https://textlore.app/guides/print-text-messages-as-a-book/): A hardcover with your photos in it, about $34 delivered in the US. Steps, a free cover and order dates.
 - [Save the photos and voice messages they sent](https://textlore.app/guides/save-photos-and-voice-messages-from-texts/): Every file from 1 person, kept even after Messages offloads it.
 - [How to keep your text messages forever on a Mac](https://textlore.app/guides/keep-text-messages-forever-mac/): 2 settings, the iCloud catch, and an archive that's yours.
 - [Save your texts before you switch phones](https://textlore.app/guides/save-text-messages-before-switching-phones/): A copy on your Mac, and turning off iMessage before Android.

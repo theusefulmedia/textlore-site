@@ -591,5 +591,7 @@ P.append(dict(
 
 if __name__ == "__main__":
     for p in P:
+        if p["slug"] == "print-text-messages-as-a-book":
+            continue  # edited by hand since 31 Dec 2026 (L-967): tools/pages/guide-print-text-messages-as-a-book.html
         page(p)
     print(len(P), "pages")

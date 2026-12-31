@@ -1,21 +1,54 @@
 <!--
 path: guides/print-text-messages-as-a-book/index.html
-title: How to turn a loved one's text messages into a keepsake book
-description: Make a printed book or PDF keepsake of text messages from a parent, partner or friend: export the chat with photos from your Mac in a clean bubble style, then print it.
+title: How to print text messages as a book, photos and all
+description: Turn an iMessage chat into a hardcover book with your photos in it, about $34 delivered in the US. Steps for Mac, a free cover and order dates.
 head: guide-print-text-messages-as-a-book-head.txt
 dlbar: yes
 -->
+<style>
+.bk-art { justify-self: center; width: min(460px, 100%); height: auto; border-radius: 28px; box-shadow: var(--shadow); transition: transform .6s var(--spring); }
+.bk-art:hover { transform: translateY(-4px) rotate(-.6deg); }
+.bk-dates { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 18px 0 0; padding: 0; list-style: none; }
+.prose .bk-dates { padding: 0; }
+.prose .bk-dates li { margin: 0; padding: 18px; border-radius: 20px; background: var(--card); box-shadow: var(--shadow-s), inset 0 0 0 1px var(--line); transition: transform .3s var(--spring); }
+.prose .bk-dates li:hover { transform: translateY(-3px); }
+.bk-dates b { display: block; font: 400 27px/1.1 var(--serif); color: var(--ink); }
+.bk-dates span { display: block; margin-top: 8px; font-size: 15px; line-height: 1.4; }
+.bk-dates li.is-past { opacity: .55; }
+.bk-dates li.is-past b { text-decoration: line-through; }
+.bk-pages { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin: 20px 0 0; }
+.bk-pages img { display: block; width: 100%; height: auto; border-radius: 6px; background: #fff; box-shadow: var(--shadow); transition: transform .4s var(--spring); }
+.bk-pages a:hover img { transform: translateY(-5px); }
+.bk-cover { display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 26px; align-items: center; margin: 14px 0 6px; }
+.bk-cover img { width: 100%; height: auto; border-radius: 4px 10px 10px 4px; box-shadow: var(--shadow); transition: transform .5s var(--spring); }
+.bk-cover:hover img { transform: rotate(-1.5deg) translateY(-3px); }
+.bk-cover .btns { margin: 16px 0; }
+.bk-over .bk-vday { display: none; }
+@media (max-width: 860px) { .bk-art { width: min(420px, 100%); } }
+@media (max-width: 640px) {
+  .bk-dates { grid-template-columns: minmax(0, 1fr); }
+  .prose .bk-dates li { display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 12px; align-items: center; padding: 14px 16px; }
+  .bk-cover { grid-template-columns: minmax(0, 1fr); } .bk-cover img { width: 190px; margin: 0 auto; } .bk-cover .btns .btn { width: 100%; }
+  .bk-dates b { font-size: 23px; } .bk-dates span { margin: 0; }
+  .bk-table th:nth-child(2), .bk-table td:nth-child(2) { display: table-cell !important; }
+  .bk-pages { grid-auto-flow: column; grid-template-columns: none; grid-auto-columns: 74%; overflow-x: auto; scroll-snap-type: x mandatory; margin-inline: calc(var(--gutter) * -1); padding: 6px var(--gutter) 26px; scrollbar-width: none; }
+  .bk-pages::-webkit-scrollbar { display: none; }
+  .bk-pages a { scroll-snap-align: center; }
+}
+@media (prefers-reduced-motion: reduce) { .bk-art, .bk-dates li, .bk-pages img, .bk-cover img { transition: none; } }
+</style>
+<script>if (Date.now() > Date.parse('2027-02-14T12:00:00Z')) document.documentElement.classList.add('bk-over');</script>
 <main id="main">
 
 <section class="page-hero guide-hero">
   <div class="wrap page-hero__grid">
     <div>
       <p class="eyebrow"><a href="/guides/">Guides</a></p>
-      <h1>How to turn text messages into a keepsake book, <em>from your Mac.</em></h1>
-      <p class="lede">Years of good mornings, jokes and photos make a beautiful book. You can make a clean PDF from your Mac in a few minutes and print it at home or with a photo book service.</p>
-      <p class="guide-meta">Updated 24 November 2026. For Messages on macOS 26 and later.</p>
+      <h1>Turn your texts into a printed book, <em>photos and all.</em></h1>
+      <p class="lede">The first hello, the inside jokes, the photo from the lake. Your Mac can turn a chat into a PDF, and a print shop can turn that into a hardcover you can wrap.</p>
+      <p class="guide-meta">Updated 31 December 2026. For Messages on macOS 26 and later.</p>
     </div>
-    <svg class="page-hero__art" data-rings="art" viewBox="0 0 600 600" aria-hidden="true"></svg>
+    <img class="bk-art" src="/img/book/book-960.webp" width="960" height="960" alt="An illustrated open book with chat bubbles and a photo printed on its pages." fetchpriority="high">
   </div>
 </section>
 
@@ -23,87 +56,116 @@ dlbar: yes
   <div class="wrap doc__grid">
     <nav class="toc" aria-label="On this page">
       <p>On this page</p>
-      <a href="#quick-answer">Quick answer</a><a href="#choose">1. Choose what goes in</a><a href="#export">2. Make the PDF</a><a href="#print">3. Print it</a><a href="#forever">Textlore Forever</a><a href="#faq">Questions</a>
+      <a href="#quick-answer">Quick answer</a><a class="bk-vday" href="#dates">Valentine's dates</a><a href="#pages">See the pages</a><a href="#choose">1. Pick the best parts</a><a href="#photos">2. Get your photos</a><a href="#export">3. Make the PDF</a><a href="#print">4. Print it</a><a href="#faq">Questions</a>
     </nav>
     <div class="prose">
 
 <section id="quick-answer">
-  <h2><span class="ic">{{icon:doc}}</span>Quick answer</h2>
-  <p class="aside">Export the conversation from Textlore as a PDF in bubble style, with date headings and photos full size. Pick a year or the whole chat. Print it at home, or upload the PDF to a print-on-demand book service.</p>
-  <table class="table guide-table"><thead><tr><th scope="col">Way</th><th scope="col">Good for</th><th scope="col">Catch</th></tr></thead><tbody><tr><td>Screenshot every screen</td><td>A short chat</td><td>Hundreds of images to arrange.</td></tr><tr><td>Print from Messages</td><td>A few weeks</td><td>No date range, photos hit and miss.</td></tr><tr><td>Textlore PDF</td><td>Years, with photos and dates</td><td>Paid app after a 14-day trial.</td></tr></tbody></table>
+  <h2><span class="ic">{{icon:bolt}}</span>Quick answer</h2>
+  <p class="aside">Export the chat from Textlore on your Mac as a PDF, with bubbles and full size photos. Upload it to a book printer with our free cover. A 150-page color hardcover costs about $34 delivered in the US.</p>
+</section>
+
+<section id="dates" class="bk-vday">
+  <h2><span class="ic">{{icon:keep}}</span>For Valentine's Day, order by</h2>
+  <ul class="bk-dates">
+    <li data-by="2027-01-26"><b>26 Jan</b><span>Hardcover from Mixam, cheapest post</span></li>
+    <li data-by="2027-01-28"><b>28 Jan</b><span>Hardcover from Mixam, air express</span></li>
+    <li data-by="2027-02-12"><b>12 Feb</b><span>Short book from a local print shop</span></li>
+  </ul>
+  <p>US delivery, with 3 spare working days for the 2 hardcovers. Printers set the final date, so check it before you pay.</p>
+</section>
+
+<section id="pages">
+  <h2><span class="ic">{{icon:photo}}</span>See the pages</h2>
+  <p>Real pages from Textlore's PDF export. The chat is made up.</p>
+  <div class="bk-pages" tabindex="0" role="region" aria-label="Sample pages">
+    <a href="/img/book/page-a-1400.webp"><img src="/img/book/page-a-700.webp" width="700" height="906" loading="lazy" alt="The first pages: how it began, with a photo of the first dinner."></a>
+    <a href="/img/book/page-b-1400.webp"><img src="/img/book/page-b-700.webp" width="700" height="906" loading="lazy" alt="A photo page from the middle of the book."></a>
+    <a href="/img/book/page-c-1400.webp"><img src="/img/book/page-c-700.webp" width="700" height="906" loading="lazy" alt="A page with a birthday photo and reactions."></a>
+  </div>
 </section>
 
 <section id="choose">
-  <h2><span class="ic">{{icon:rings}}</span>1. Choose what goes in</h2>
-
+  <h2><span class="ic">{{icon:search}}</span>1. Pick the best parts</h2>
+  <p>Aim for about 150 pages. That's roughly 1,000 messages with photos.</p>
   <ul>
-    <li><strong>The whole conversation</strong> for a full record, or <strong>1 year</strong> for a lighter book.</li>
-    <li><strong>A few special days</strong>: select them with Shift-click and export only those.</li>
-    <li>Use search to find favourites, like <em>love you</em>, <em>proud of you</em> or a nickname.</li>
+    <li><strong>By date:</strong> your first year, or a trip.</li>
+    <li><strong>By hand:</strong> click <strong>Select</strong>, pick a message, then Shift-click another to take everything between.</li>
+    <li><strong>By memory:</strong> search for <em>love you</em>, a nickname or a place, then right-click and choose <strong>Select This Day</strong>.</li>
   </ul>
 </section>
 
-<section id="export">
-  <h2><span class="ic">{{icon:export}}</span>2. Make the PDF</h2>
-
+<section id="photos">
+  <h2><span class="ic">{{icon:cloud}}</span>2. Get your photos on the Mac</h2>
+  <p>Photos that are still in iCloud print as grey boxes. Bring them back first:</p>
   <ol>
-    <li>Open the conversation in Textlore and pick the dates.</li>
-    <li>Choose PDF, <strong>bubble style</strong>, light, date headings on, photos full size, phone numbers off.</li>
-    <li>Check the live preview, then export.</li>
+    <li>In Messages, open the chat and click the <strong>Info</strong> button at the top right.</li>
+    <li>Scroll down and click <strong>Download</strong>. No Download button means they're all here.</li>
+  </ol>
+</section>
+
+<section id="export">
+  <h2><span class="ic">{{icon:export}}</span>3. Make the PDF</h2>
+  <ol>
+    <li>In Textlore, open the chat and press <kbd>⇧⌘E</kbd>. If you picked messages by hand, press <kbd>⌘E</kbd>.</li>
+    <li>Set Format to <strong>PDF</strong>, Photos to <strong>Full</strong>, Style to <strong>Bubbles</strong> and Appearance to <strong>Light</strong>.</li>
+    <li>Turn <strong>Timestamps</strong> off for a cleaner page. Keep <strong>Date headings</strong> on.</li>
+    <li>Check the preview, then click <strong>Export…</strong></li>
   </ol>
   <div class="showcase" data-scheme="auto"><div class="frame__win">{{shot:export-options|(max-width: 960px) calc(100vw - 32px), 760px|The Textlore export options with a bubble-style preview of the conversation.}}</div></div>
 </section>
 
 <section id="print">
-  <h2><span class="ic">{{icon:doc}}</span>3. Print it</h2>
-
-  <ul>
-    <li><strong>At home:</strong> print double-sided and put it in a ring binder or a simple folder.</li>
-    <li><strong>As a book:</strong> most print-on-demand services take a PDF upload. Check their page size, and choose a matching size in the print dialog.</li>
-    <li>Keep the PDF too. A file outlasts paper.</li>
-  </ul>
+  <h2><span class="ic">{{icon:doc}}</span>4. Print it</h2>
+  <p>Prices are for 1 copy in color, delivered in the US. Checked 31 December 2026.</p>
+  <table class="table guide-table bk-table"><thead><tr><th scope="col">Printer</th><th scope="col">What you get</th><th scope="col">Price</th></tr></thead><tbody>
+    <tr><td><a href="https://mixam.com/hardcoverbooks" rel="noopener">Mixam</a></td><td>Letter size hardcover, 152 pages</td><td>$33.55</td></tr>
+    <tr><td><a href="https://www.lulu.com/pricing" rel="noopener">Lulu</a></td><td>Letter size hardcover, 150 pages</td><td>$48.89</td></tr>
+    <tr><td><a href="https://www.staples.com/services/printing/offers/color-copies-and-printing/" rel="noopener">Staples</a></td><td>30 color pages, picked up in store</td><td>$24 plus binding</td></tr>
+  </tbody></table>
+  <h3 id="cover">A free cover for your book</h3>
+  <div class="bk-cover">
+    <img src="/img/book/cover-480.webp" width="480" height="621" loading="lazy" alt="The free book cover: Our story, in texts, above an illustrated open book.">
+    <div>
+      <p>A hardcover needs 3 cover files: front, back and spine. We made them for you. They fit any page count up to about 400.</p>
+      <div class="btns">
+        <a class="btn btn--ghost" href="/files/textlore-book-cover-letter.zip" download>{{icon:download}}Cover, US Letter</a>
+        <a class="btn btn--ghost" href="/files/textlore-book-cover-a4.zip" download>{{icon:download}}Cover, A4</a>
+      </div>
+      <p>Rather use your own photo? Save it with the word <em>front</em> in the file name and use it in place of our front cover.</p>
+    </div>
+  </div>
+  <h3>Order it from Mixam</h3>
+  <ol>
+    <li>Open <a href="https://mixam.com/hardcoverbooks" rel="noopener">Mixam's hardcover page</a>. Set 1 copy and <strong>Letter</strong> size (<strong>A4</strong> outside the US and Canada).</li>
+    <li>Set the page count. It goes up in 4s, so pick the next number above your PDF.</li>
+    <li>Click <strong>Add to Cart</strong>, then <strong>Continue as Guest</strong>.</li>
+    <li>Upload your PDF and the 3 cover files. They drop into the right places by themselves.</li>
+    <li>Look through the preview, then pay.</li>
+  </ol>
+  <p>Mixam may flag emoji as low resolution. They print a little soft, and you can carry on.</p>
+  <p>Mixam also has shops for the UK, Ireland, Germany, Canada and Australia, with their own prices and dates.</p>
+  <p class="note-box">{{icon:lock}}<span>Your chat stays on your Mac until you send the PDF to a printer. Too private for that? Print it at home, double-sided, and put it in a nice binder.</span></p>
 </section>
 
 <section id="buy">
-
-<div class="forever" id="forever">
-  <svg class="forever__rings" data-rings="art" viewBox="0 0 600 600" aria-hidden="true"></svg>
-  <div class="forever__text">
-    <p class="forever__tag">{{icon:keep}} Textlore Forever</p>
-    <h3>For texts you need to keep for years.</h3>
-    <p>A keepsake should outlast your Mac. Textlore Forever is the same app with every future major version included: 2.0, 3.0 and on, for as long as Textlore is made. One payment, 2 Macs, no subscription.</p>
-    <ul class="forever__list">
-      <li>{{icon:check}} Every 1.x update, like the standard licence</li>
-      <li>{{icon:check}} Every future major version, free</li>
-      <li>{{icon:check}} The same 14-day free trial first</li>
-    </ul>
-  </div>
-  <div class="forever__buy">
-    <p class="forever__price"><b>$79</b><span>once</span></p>
-    <a class="btn btn--big btn--amber btn--shine buy magnet" href="{{FOREVER}}"><span class="btn__two"><span>Get Textlore Forever</span><small>All future versions</small></span></a>
-    <a class="forever__alt" href="{{BUY}}">{{lp:Or the standard licence, $29|Or the standard licence, $39}}</a>
-  </div>
-</div>
-
-
   <div class="guide-cta">
     <img src="/img/icon-192.webp" width="64" height="64" alt="" loading="lazy">
     <div class="guide-cta__text">
-      <b>Make a keepsake PDF in a few minutes.</b>
-      <span>Every feature is free for 14 days. No account, no email, no card.</span>
+      <b>Make your book's PDF today.</b>
+      <span>Every feature is free for 14 days. Keep it for ${{LADDER_PRICE}} once, and every text stays searchable on your Mac.</span>
     </div>
     <div class="btns">
       <a class="btn btn--big download magnet" href="{{DOWNLOAD}}">{{icon:apple}}<span class="btn__two">Download free<small>14 days, no account</small></span></a>
-      <a class="btn btn--big btn--ghost magnet" href="#forever">See Textlore Forever</a>
+      <a class="btn btn--big btn--ghost buy magnet" href="{{BUY}}">Buy Textlore, ${{LADDER_PRICE}}</a>
     </div>
   </div>
-
 </section>
 
 <section id="faq" class="guide-faq faq">
   <h2><span class="ic">{{icon:help}}</span>Questions</h2>
   <div class="faq__list">
-    <details><summary>Can I include photos and stickers?</summary><div><p>Photos that are on your Mac go in. Textlore keeps its own copy of photos from the day you install it.</p></div></details><details><summary>Will phone numbers show in the book?</summary><div><p>Not unless you switch them on. They are hidden by default.</p></div></details><details><summary>Can I make a book from a group chat?</summary><div><p>Yes. Each person's name shows above their messages.</p></div></details><details><summary>Can I make a book from WhatsApp messages?</summary><div><p>Yes. Import the WhatsApp chat export into Textlore and export it the same way.</p></div></details><details><summary>How long does it take?</summary><div><p>A few minutes for the PDF. Printing depends on the service you choose.</p></div></details>
+    <details><summary>Can I include photos?</summary><div><p>Yes. Photos that are on your Mac print in color, at the size you choose. Photos that are still in iCloud print as grey boxes, so download them in Messages first (step 2).</p></div></details><details><summary>How many messages fit in a book?</summary><div><p>In our test, about 1,000 messages with around 70 photos filled 150 pages. The whole chat can run past 1,000 pages, so a best-of book works better.</p></div></details><details><summary>Does anyone else see my messages?</summary><div><p>Textlore reads them on your Mac and never uploads them. The printer gets the PDF only when you send it. If a chat is too private for that, print it at home.</p></div></details><details><summary>Will phone numbers show in the book?</summary><div><p>No. Phone numbers and emails are hidden unless you switch them on.</p></div></details><details><summary>What else prints on the pages?</summary><div><p>A small footer with the page number and the words Exported from Textlore.</p></div></details><details><summary>Can I make a book from a group chat or WhatsApp?</summary><div><p>Yes to both. In a group, each person's name shows above their messages. For WhatsApp, import the chat export into Textlore first.</p></div></details><details><summary>Do I have to pay for Textlore?</summary><div><p>Every feature is free for 14 days, including this export. After that it's ${{LADDER_PRICE}} once.</p></div></details>
   </div>
 </section>
     </div>
@@ -117,9 +179,27 @@ dlbar: yes
     <p class="rise">Download Textlore and try every feature free for 14 days.</p>
     <div class="btns rise">
       <a class="btn btn--big btn--amber btn--shine download magnet" href="{{DOWNLOAD}}">{{icon:apple}}<span class="btn__two">Download free<small>14 days, no account</small></span></a>
-      <a class="btn btn--big btn--ghost buy magnet" href="{{FOREVER}}">Textlore Forever, $79</a>
+      <a class="btn btn--big btn--ghost buy magnet" href="{{BUY}}">Buy Textlore, ${{LADDER_PRICE}}</a>
     </div>
   </div>
 </section>
 
 </main>
+<script>
+(function () {
+  var row = document.querySelector('.bk-pages'), down = null, moved = false;
+  row.addEventListener('keydown', function (e) {
+    var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+    if (d) { e.preventDefault(); row.scrollBy({ left: d * row.clientWidth * .76, behavior: 'smooth' }); }
+  });
+  row.addEventListener('pointerdown', function (e) { if (e.pointerType === 'mouse') { down = e.clientX + row.scrollLeft; moved = false; } });
+  window.addEventListener('pointermove', function (e) { if (down !== null) { var x = down - e.clientX; if (Math.abs(x - row.scrollLeft) > 4) moved = true; row.scrollLeft = x; } });
+  window.addEventListener('pointerup', function () { down = null; });
+  row.addEventListener('dragstart', function (e) { e.preventDefault(); });
+  row.addEventListener('click', function (e) { if (moved) { e.preventDefault(); moved = false; } }, true);
+  var now = new Date();
+  document.querySelectorAll('.bk-dates [data-by]').forEach(function (li) {
+    if (now > new Date(li.dataset.by + 'T23:59:59-05:00')) { li.classList.add('is-past'); li.querySelector('span').textContent = 'Too late for this one'; }
+  });
+})();
+</script>
